@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BAD | Shenzhen Construction Tech Scout</title>
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="appShell" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-lockup">
+          <img class="brand-logo" src="assets/logos/BAD_logo_compact.png" alt="BAD.">
+          <span class="brand-meta">Shenzhen Tech Scout</span>
+        </div>
+        <div class="topbar-actions">
+          <span id="resultCount" class="count-pill">28 / 28</span>
+          <button id="shortlistToggleBtn" type="button" class="btn-shortlist pressable">SHORTLIST [0]</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-kicker">Executive Brief | Shenzhen &amp; Africa Construction Technology</div>
+        <blockquote class="hero-quote">"Bridging Shenzhen's automated fabrication ecosystem and global computational robotics with low-carbon, locally viable construction across Africa."</blockquote>
+        <p class="hero-sub">28 verified references across robotic modular systems, 3D concrete &amp; raw-earth printing, design-to-fabrication, site robotics, AI/BIM software, Africa-proven circular platforms, and Shenzhen visit targets. Tap or swipe sheets smoothly.</p>
+      </section>
+
+      <section class="controls" aria-label="Filter catalog">
+        <div class="cat-strip-wrap">
+          <div id="catStrip" class="cat-strip"></div>
+        </div>
+        <div class="filter-row">
+          <div class="search-wrap">
+            <input id="searchInput" class="search-input" type="search" placeholder="Search AUAR, earth printing, DJI, Kenya, ETH, MiC...">
+          </div>
+          <div class="quick-filters">
+            <button id="chipAfrica" type="button" class="chip pressable">Africa Proven / High</button>
+            <button id="chipShenzhen" type="button" class="chip pressable">Shenzhen Visits</button>
+            <button id="chipPaper" type="button" class="chip pressable">Has Paper / DOI</button>
+            <button id="chipShortlist" type="button" class="chip pressable">Shortlisted Only</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="projectGrid" class="grid" aria-live="polite"></section>
+    </main>
+
+    <footer class="footer">
+      <span>BAD — Built by Associative Data | Shenzhen Construction Tech Scout</span>
+      <span>12 . 2026 | Mobile Field Catalog</span>
+    </footer>
+  </div>
+
+  <!-- Draggable Detail Sheet -->
+  <div id="detailOverlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="detailKicker">
+    <div class="sheet">
+      <div class="sheet-grabber-wrap" aria-hidden="true"><div class="sheet-grabber"></div></div>
+      <div class="sheet-head">
+        <span id="detailKicker" class="sheet-kicker">PROJECT DETAIL</span>
+        <button id="closeDetailBtn" type="button" class="btn-close pressable">Close</button>
+      </div>
+      <div id="detailBody" class="sheet-body"></div>
+      <div class="drawer-actions">
+        <button id="detailShortlistBtn" type="button" class="btn-action pressable">+ ADD TO SHORTLIST</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Draggable Shortlist Drawer -->
+  <div id="drawerOverlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="sheet">
+      <div class="sheet-grabber-wrap" aria-hidden="true"><div class="sheet-grabber"></div></div>
+      <div class="sheet-head">
+        <span id="drawerTitle" class="sheet-kicker">Scout Shortlist &amp; Field Notes</span>
+        <button id="closeDrawerBtn" type="button" class="btn-close pressable">Close</button>
+      </div>
+      <div id="drawerBody" class="sheet-body"></div>
+      <div class="drawer-actions">
+        <button id="copySummaryBtn" type="button" class="btn-action pressable dark">Copy WeChat / WhatsApp</button>
+        <button id="exportJsonBtn" type="button" class="btn-action pressable">Export JSON</button>
+        <button id="clearListBtn" type="button" class="btn-action pressable">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Frosted Undo Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span id="toastMsg"></span>
+    <button id="toastUndoBtn" type="button" class="toast-undo pressable" style="display:none;">Undo</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
