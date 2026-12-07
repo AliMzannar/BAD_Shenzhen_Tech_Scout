@@ -147,7 +147,17 @@
     }
     haptic(8);
     saveState();
-    renderAll();
+    renderHeader();
+    if (state.onlyShortlisted) {
+      renderGrid();
+      return;
+    }
+    const checked = isShortlisted(id);
+    document.querySelectorAll(`.btn-check[data-check="${id}"]`).forEach((btn) => {
+      btn.classList.toggle("checked", checked);
+      btn.setAttribute("aria-pressed", String(checked));
+      btn.textContent = checked ? "[✓]" : "[ ]";
+    });
   }
 
   function getImgSrc(p) {
@@ -178,7 +188,7 @@
   const catWSpring = new Spring(0);
   let catInitialized = false;
 
-  function syncCategoryIndicator(instant = false) {
+  function syncCategoryIndicator(instant = false, scrollStrip = false) {
     const strip = document.getElementById("catStrip");
     const ind = document.getElementById("catIndicator");
     const active = strip.querySelector(".cat-tab.active");
@@ -201,7 +211,13 @@
       catXSpring.to(targetX, { damping: 1.0, response: 0.28 });
       catWSpring.to(targetW, { damping: 1.0, response: 0.28 });
     }
-    active.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "nearest", inline: "center" });
+    if (scrollStrip) {
+      const wrap = document.querySelector(".cat-strip-wrap");
+      if (wrap) {
+        const targetLeft = active.offsetLeft - (wrap.clientWidth - active.offsetWidth) / 2;
+        wrap.scrollTo({ left: Math.max(0, targetLeft), behavior: prefersReducedMotion() ? "auto" : "smooth" });
+      }
+    }
   }
 
   /* Draggable, Interruptible Sheet Controller (§2, §3, §4, §5, §6, §7, §9) */
@@ -237,6 +253,7 @@
       if (shell && !prefersReducedMotion()) {
         const sc = 1 - 0.026 * progress;
         const rad = 16 * progress;
+        shell.classList.toggle("is-pushed", progress > 0.002);
         shell.style.transform = progress > 0.002 ? `scale(${sc.toFixed(4)})` : "none";
         shell.style.borderRadius = progress > 0.002 ? `${rad.toFixed(1)}px` : "0px";
       }
@@ -265,6 +282,7 @@
           if (!isOpen) {
             overlay.classList.remove("open");
             if (shell) {
+              shell.classList.remove("is-pushed");
               shell.style.transform = "none";
               shell.style.borderRadius = "0px";
             }
@@ -410,7 +428,7 @@
     btn.classList.toggle("has-items", state.shortlist.length > 0);
   }
 
-  function renderCategories(instant = false) {
+  function initCategories() {
     const strip = document.getElementById("catStrip");
     const tabs = [{ id: "ALL", short_name: `ALL (${DATA.projects.length})` }, ...DATA.categories];
     const buttonsHtml = tabs
@@ -421,11 +439,14 @@
     strip.querySelectorAll(".cat-tab").forEach((el) => {
       el.addEventListener("click", () => {
         state.category = el.getAttribute("data-cat");
+        strip.querySelectorAll(".cat-tab").forEach((t) => t.classList.toggle("active", t === el));
         haptic(6);
-        renderAll();
+        syncCategoryIndicator(false, true);
+        renderHeader();
+        renderGrid();
       });
     });
-    requestAnimationFrame(() => syncCategoryIndicator(instant));
+    requestAnimationFrame(() => syncCategoryIndicator(true, false));
   }
 
   function renderGrid() {
@@ -619,9 +640,8 @@
     showToast(`Exported ${items.length} item(s) to JSON`);
   }
 
-  function renderAll(instantCat = false) {
+  function renderAll() {
     renderHeader();
-    renderCategories(instantCat);
     renderGrid();
   }
 
@@ -629,10 +649,16 @@
     detailSheetCtrl = createSheetController("detailOverlay");
     drawerSheetCtrl = createSheetController("drawerOverlay");
 
+    let lastWidth = window.innerWidth;
     window.addEventListener("scroll", () => {
       document.body.classList.toggle("is-scrolled", window.scrollY > 8);
     }, { passive: true });
-    window.addEventListener("resize", () => syncCategoryIndicator(true), { passive: true });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth !== lastWidth) {
+        lastWidth = window.innerWidth;
+        syncCategoryIndicator(true, false);
+      }
+    }, { passive: true });
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       state.search = e.target.value;
@@ -682,8 +708,9 @@
       const resp = await fetch("data/projects.json");
       DATA = await resp.json();
     }
+    initCategories();
     bindEvents();
-    renderAll(true);
+    renderAll();
   }
 
   document.addEventListener("DOMContentLoaded", init);

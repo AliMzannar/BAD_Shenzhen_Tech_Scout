@@ -44,6 +44,10 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+html {
+  overflow-x: clip;
+}
+
 html, body {
   background: #F5F5F7;
   color: var(--ink-primary);
@@ -51,7 +55,6 @@ html, body {
   font-size: 0.9375rem;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
 }
 
 a {
@@ -80,11 +83,14 @@ button {
   transform: scale(0.96);
 }
 
-/* Background shell pushed back smoothly when sheet opens (§12) */
+/* Background shell pushed back smoothly only while sheet is open/dragging (§12) */
 .app-shell {
   min-height: 100dvh;
   background: var(--surface-canvas);
   transform-origin: center top;
+}
+
+.app-shell.is-pushed {
   will-change: transform, border-radius;
 }
 
