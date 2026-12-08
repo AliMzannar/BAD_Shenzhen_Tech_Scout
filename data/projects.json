@@ -4,8 +4,8 @@
     "subtitle": "Global & Africa-Deployable Building Systems, Robotics, 3D Printing & AI",
     "brand": "BAD — Built by Associative Data",
     "date": "12 . 2026",
-    "version": "1.0.0",
-    "total_projects": 34
+    "version": "2.0.0",
+    "total_projects": 46
   },
   "categories": [
     {
@@ -55,7 +55,7 @@
       "num": "07",
       "name": "Shenzhen & GBA Construction Tech Ecosystem",
       "short_name": "07 SHENZHEN",
-      "abstract": "Visitable Greater Bay Area smart factories, robotic 3D concrete printing landmarks, RoBIM fabrication OS, and reality-capture drones."
+      "abstract": "22 Shenzhen & Greater Bay Area rapid-construction leaders spanning volumetric steel/aluminum/concrete MiC, export flat-pack & smart capsule systems, robotic 3D concrete printing, site robotics, and reality-capture drones."
     }
   ],
   "projects": [
@@ -88,7 +88,8 @@
         "https://www.auar.io",
         "https://www.auar.io/technology"
       ],
-      "wikimedia_query": "ABB industrial robot wood timber fabrication"
+      "wikimedia_query": "ABB industrial robot wood timber fabrication",
+      "rapid_construction": true
     },
     {
       "id": "p02",
@@ -119,7 +120,8 @@
         "https://dfabhouse.ch/spatial-timber-assemblies/",
         "https://dfabhouse.ch"
       ],
-      "wikimedia_query": "DFAB HOUSE Empa NEST timber"
+      "wikimedia_query": "DFAB HOUSE Empa NEST timber",
+      "rapid_construction": true
     },
     {
       "id": "p03",
@@ -150,7 +152,8 @@
         "https://intelligent-city.com",
         "https://intelligent-city.com/technology/"
       ],
-      "wikimedia_query": "cross laminated timber robotic manufacturing"
+      "wikimedia_query": "cross laminated timber robotic manufacturing",
+      "rapid_construction": true
     },
     {
       "id": "p04",
@@ -181,7 +184,8 @@
         "https://www.wikihouse.cc",
         "https://www.wikihouse.cc/blocks"
       ],
-      "wikimedia_query": "WikiHouse CNC plywood building"
+      "wikimedia_query": "WikiHouse CNC plywood building",
+      "rapid_construction": true
     },
     {
       "id": "p05",
@@ -212,7 +216,8 @@
         "https://www.14trees.com",
         "https://www.14trees.com/projects"
       ],
-      "wikimedia_query": "3D printed house concrete Malawi Kenya"
+      "wikimedia_query": "3D printed house concrete Malawi Kenya",
+      "rapid_construction": true
     },
     {
       "id": "p06",
@@ -243,7 +248,8 @@
         "https://www.3dwasp.com/en/3d-printed-house-tecla/",
         "https://www.3dwasp.com"
       ],
-      "wikimedia_query": "TECLA 3D printed earth house WASP"
+      "wikimedia_query": "TECLA 3D printed earth house WASP",
+      "rapid_construction": true
     },
     {
       "id": "p07",
@@ -274,7 +280,8 @@
         "https://iaac.net/project/tova/",
         "https://advancedarchitecturegroup.net"
       ],
-      "wikimedia_query": "IAAC TOVA 3D printed earth"
+      "wikimedia_query": "IAAC TOVA 3D printed earth",
+      "rapid_construction": true
     },
     {
       "id": "p08",
@@ -305,7 +312,8 @@
         "https://www.cobod.com",
         "https://www.cobod.com/bod2/"
       ],
-      "wikimedia_query": "COBOD BOD2 3D construction printer"
+      "wikimedia_query": "COBOD BOD2 3D construction printer",
+      "rapid_construction": true
     },
     {
       "id": "p09",
@@ -336,7 +344,8 @@
         "https://www.icd.uni-stuttgart.de/projects/hybrid-flax-pavilion/",
         "https://www.intcdc.uni-stuttgart.de"
       ],
-      "wikimedia_query": "ICD ITKE pavilion Stuttgart"
+      "wikimedia_query": "ICD ITKE pavilion Stuttgart",
+      "rapid_construction": true
     },
     {
       "id": "p10",
@@ -367,7 +376,8 @@
         "https://www.icd.uni-stuttgart.de/projects/wangen-tower/",
         "https://www.intcdc.uni-stuttgart.de"
       ],
-      "wikimedia_query": "Wangen Turm Wangen Tower wood"
+      "wikimedia_query": "Wangen Turm Wangen Tower wood",
+      "rapid_construction": true
     },
     {
       "id": "p11",
@@ -398,7 +408,8 @@
         "https://dfab.ch",
         "https://block.arch.ethz.ch/brg/project/knitcandela-mexico-city"
       ],
-      "wikimedia_query": "KnitCandela ETH Zurich"
+      "wikimedia_query": "KnitCandela ETH Zurich",
+      "rapid_construction": true
     },
     {
       "id": "p12",
@@ -429,7 +440,8 @@
         "https://compas.dev",
         "https://block.arch.ethz.ch"
       ],
-      "wikimedia_query": "Mapungubwe Interpretive Centre vaults"
+      "wikimedia_query": "Mapungubwe Interpretive Centre vaults",
+      "rapid_construction": false
     },
     {
       "id": "p13",
@@ -460,7 +472,8 @@
         "https://www.fbr.com.au",
         "https://www.fbr.com.au/view/hadrian-x"
       ],
-      "wikimedia_query": "bricklaying robot construction masonry"
+      "wikimedia_query": "bricklaying robot construction masonry",
+      "rapid_construction": true
     },
     {
       "id": "p14",
@@ -490,7 +503,8 @@
       "image_source_urls": [
         "https://www.dustyrobotics.com"
       ],
-      "wikimedia_query": "construction layout robot floor plan"
+      "wikimedia_query": "construction layout robot floor plan",
+      "rapid_construction": true
     },
     {
       "id": "p15",
@@ -521,7 +535,8 @@
         "https://www.hilti.com",
         "https://www.hilti.com/c/CLS_MEA_TOOL_INSERT_7127/CLS_CONSTRUCTION_ROBOTS_7127"
       ],
-      "wikimedia_query": "Hilti Jaibot construction robot"
+      "wikimedia_query": "Hilti Jaibot construction robot",
+      "rapid_construction": true
     },
     {
       "id": "p16",
@@ -551,7 +566,8 @@
       "image_source_urls": [
         "https://www.canvas.build"
       ],
-      "wikimedia_query": "drywall finishing construction interior"
+      "wikimedia_query": "drywall finishing construction interior",
+      "rapid_construction": true
     },
     {
       "id": "p17",
@@ -581,7 +597,8 @@
       "image_source_urls": [
         "https://buildots.com"
       ],
-      "wikimedia_query": "360 camera construction site engineer"
+      "wikimedia_query": "360 camera construction site engineer",
+      "rapid_construction": false
     },
     {
       "id": "p18",
@@ -611,7 +628,8 @@
       "image_source_urls": [
         "https://www.alicetechnologies.com"
       ],
-      "wikimedia_query": "construction site tower cranes BIM schedule"
+      "wikimedia_query": "construction site tower cranes BIM schedule",
+      "rapid_construction": false
     },
     {
       "id": "p19",
@@ -641,7 +659,8 @@
       "image_source_urls": [
         "https://www.testfit.io"
       ],
-      "wikimedia_query": "parametric architecture urban massing model"
+      "wikimedia_query": "parametric architecture urban massing model",
+      "rapid_construction": false
     },
     {
       "id": "p20",
@@ -671,7 +690,8 @@
       "image_source_urls": [
         "https://speckle.systems"
       ],
-      "wikimedia_query": "3D CAD parametric wireframe model"
+      "wikimedia_query": "3D CAD parametric wireframe model",
+      "rapid_construction": false
     },
     {
       "id": "p21",
@@ -701,7 +721,8 @@
       "image_source_urls": [
         "https://www.buildkubik.com"
       ],
-      "wikimedia_query": "interlocking plastic bricks recycled construction"
+      "wikimedia_query": "interlocking plastic bricks recycled construction",
+      "rapid_construction": true
     },
     {
       "id": "p22",
@@ -732,7 +753,8 @@
         "https://noncrete.com",
         "https://noncrete.com/technology/"
       ],
-      "wikimedia_query": "interlocking earth brick vaulted floor masonry"
+      "wikimedia_query": "interlocking earth brick vaulted floor masonry",
+      "rapid_construction": true
     },
     {
       "id": "p23",
@@ -762,7 +784,8 @@
       "image_source_urls": [
         "https://www.easyhousing.org"
       ],
-      "wikimedia_query": "timber frame modular house Uganda Africa"
+      "wikimedia_query": "timber frame modular house Uganda Africa",
+      "rapid_construction": true
     },
     {
       "id": "p24",
@@ -792,7 +815,8 @@
       "image_source_urls": [
         "https://www.hydraform.com"
       ],
-      "wikimedia_query": "compressed stabilized earth block building"
+      "wikimedia_query": "compressed stabilized earth block building",
+      "rapid_construction": true
     },
     {
       "id": "p25",
@@ -823,7 +847,13 @@
         "https://www.parametric-architecture.com/worlds-first-3d-printed-park-in-shenzhen/",
         "https://www.archdaily.com/914084/worlds-longest-3d-printed-concrete-bridge-opens-in-shanghai"
       ],
-      "wikimedia_query": "3D printed concrete bridge pavilion China"
+      "wikimedia_query": "3D printed concrete bridge pavilion China",
+      "rapid_construction": true,
+      "contact_email": "xu.weiguo@sz.tsinghua.edu.cn",
+      "contact_cc": "xwg@mail.tsinghua.edu.cn",
+      "contact_label": "Prof. Xu Weiguo & Zoina Land Lab Team",
+      "visit_hub": "Bao'an 3D-Printed Park & Tsinghua Shenzhen International Graduate School",
+      "email_focus": "your mobile robotic-arm 3D concrete printing systems, bionic lamella slicing workflows, and the Bao'an 3D-Printed Park & Book Cabin"
     },
     {
       "id": "p26",
@@ -854,7 +884,13 @@
         "https://english.cscec.com",
         "https://www.cschl.com.cn"
       ],
-      "wikimedia_query": "modular integrated construction Hong Kong Shenzhen"
+      "wikimedia_query": "modular integrated construction Hong Kong Shenzhen",
+      "rapid_construction": true,
+      "contact_email": "hlmarket@cohl.com",
+      "contact_cc": "hailong_tender@cohl.com",
+      "contact_label": "CSCEC Hailong MiC Team",
+      "visit_hub": "Longgang Modular Smart Construction Industrial Park, Shenzhen",
+      "email_focus": "CSCEC Hailong's >90% factory-finished steel and concrete MiC 'Hailong Cubes' and automated Longgang smart factory lines"
     },
     {
       "id": "p27",
@@ -884,7 +920,13 @@
       "image_source_urls": [
         "https://www.roboticplus.com"
       ],
-      "wikimedia_query": "robotic welding industrial fabrication steel"
+      "wikimedia_query": "robotic welding industrial fabrication steel",
+      "rapid_construction": true,
+      "contact_email": "public@roboticplus.com",
+      "contact_cc": "",
+      "contact_label": "RoboticPlus.AI Team",
+      "visit_hub": "GBA Robotic Fabrication Partner Facilities (Shenzhen / GBA)",
+      "email_focus": "your RoBIM intelligent fabrication OS connecting architectural BIM directly to robotic steel welding, MiC, and timber lines"
     },
     {
       "id": "p28",
@@ -915,7 +957,13 @@
         "https://www.dji.com/c/construction",
         "https://www.dji.com/enterprise"
       ],
-      "wikimedia_query": "DJI Matrice drone LiDAR surveying"
+      "wikimedia_query": "DJI Matrice drone LiDAR surveying",
+      "rapid_construction": false,
+      "contact_email": "enterprise@dji.com",
+      "contact_cc": "info@dji.com",
+      "contact_label": "DJI Enterprise Construction Team",
+      "visit_hub": "DJI Sky City HQ, Nanshan District, Shenzhen",
+      "email_focus": "DJI Enterprise Matrice LiDAR payloads and DJI Terra digital-twin workflows for rapid site surveying and construction monitoring"
     },
     {
       "id": "p29",
@@ -945,7 +993,13 @@
       "image_source_urls": [
         "https://www.cimc-mbs.com"
       ],
-      "wikimedia_query": "shipping container modular building hotel"
+      "wikimedia_query": "shipping container modular building hotel",
+      "rapid_construction": true,
+      "contact_email": "mbs@cimc.com",
+      "contact_cc": "",
+      "contact_label": "CIMC Modular Building Systems Team",
+      "visit_hub": "CIMC Group HQ (Shekou, Nanshan, Shenzhen) & Xinhui/Jiangmen Modular Base",
+      "email_focus": "CIMC MBS's containerized volumetric steel MiC systems, offsite MEP integration, and global export logistics for rapid housing and hospitality"
     },
     {
       "id": "p30",
@@ -976,7 +1030,13 @@
         "https://www.activehouse.info",
         "https://zjj.sz.gov.cn/"
       ],
-      "wikimedia_query": "Shenzhen green building solar facade architecture"
+      "wikimedia_query": "Shenzhen green building solar facade architecture",
+      "rapid_construction": false,
+      "contact_email": "",
+      "contact_cc": "",
+      "contact_label": "Shenzhen IBR Future Complex Team",
+      "visit_hub": "International Low-Carbon City (Pingdi, Longgang) & IBR Futian HQ, Shenzhen",
+      "email_focus": "the Future Complex PEDF DC microgrid and passive subtropical envelope strategies for low-energy buildings"
     },
     {
       "id": "p31",
@@ -1007,7 +1067,13 @@
         "https://sstr.cscec.com/english/",
         "https://www.cscecgreentech.com/"
       ],
-      "wikimedia_query": "steel structure modular building construction China"
+      "wikimedia_query": "steel structure modular building construction China",
+      "rapid_construction": true,
+      "contact_email": "marketing_hq@cscecsteel.com",
+      "contact_cc": "cscec-greentech@outlook.com",
+      "contact_label": "CSCEC Science & Industry Steel MiC Team",
+      "visit_hub": "CCSIC Building (Nanshan District) & Guangming GreenTech Base, Shenzhen",
+      "email_focus": "your automated steel-structure prefabrication, robotic welding lines, and rapid steel-frame MiC school and hospital systems"
     },
     {
       "id": "p32",
@@ -1038,7 +1104,13 @@
         "https://www.bzlrobot.com/en/",
         "https://www.bzlrobot.com/"
       ],
-      "wikimedia_query": "concrete screed construction robot"
+      "wikimedia_query": "concrete screed construction robot",
+      "rapid_construction": true,
+      "contact_email": "bzlbranding@countrygarden.com.cn",
+      "contact_cc": "",
+      "contact_label": "Bright Dream Robotics (Bozhilin) Team",
+      "visit_hub": "Shenzhen Deployment Sites & Shunde (Foshan) Robotics R&D Hub",
+      "email_focus": "your commercial fleet of autonomous concrete screeding, wall-plastering, tiling, and interior finishing construction robots"
     },
     {
       "id": "p33",
@@ -1068,7 +1140,13 @@
       "image_source_urls": [
         "https://www.legendrobot.com"
       ],
-      "wikimedia_query": "autonomous mobile robot indoor LiDAR"
+      "wikimedia_query": "autonomous mobile robot indoor LiDAR",
+      "rapid_construction": true,
+      "contact_email": "marketing@legendrobot.com",
+      "contact_cc": "",
+      "contact_label": "Shenzhen Legend Robot Team",
+      "visit_hub": "Shenzhen Legend Robot Showroom & Field Demo Sites",
+      "email_focus": "your LiDAR-navigated interior finishing robots for automated putty spraying, sanding, painting, and floor grinding"
     },
     {
       "id": "p34",
@@ -1098,7 +1176,450 @@
       "image_source_urls": [
         "https://www.dobot-robots.com"
       ],
-      "wikimedia_query": "collaborative robot arm 6 axis cobot"
+      "wikimedia_query": "collaborative robot arm 6 axis cobot",
+      "rapid_construction": false,
+      "contact_email": "sales@dobot-robots.com",
+      "contact_cc": "",
+      "contact_label": "Dobot Robotics Team",
+      "visit_hub": "Dobot Robotics HQ, Nanshan Zhiyuan, Shenzhen",
+      "email_focus": "Dobot's 6-axis collaborative robotic arms and open Python/ROS SDK for agile architectural fabrication and prototyping labs"
+    },
+    {
+      "id": "p35",
+      "slug": "yahgee",
+      "index": "35",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Yahgee Modular Building",
+      "organization": "Shenzhen Yahgee / China Merchants Nanshan Holdings",
+      "location": "Shenzhen HQ & Dongguan / Changshu Plants, China",
+      "region": "China / GBA",
+      "tagline": "China Merchants-backed volumetric steel MiC, PPVC & flat-pack export systems",
+      "summary": "Backed by Shenzhen Xinnanshan Holdings (China Merchants Group), Yahgee has over 20 years of engineering and manufacturing experience across steel volumetric MiC, flat-pack container buildings, and light-gauge steel (LGSF) villas. Its systems carry international certifications including Hong Kong BD MiC (19/2020), Singapore PPVC, Canada CSA, and Japan JIS.",
+      "slide_caption": "Shenzhen-backed steel MiC & flat-pack modules (HK BD MiC, SG PPVC, CSA).",
+      "key_metric": "HK MiC / SG PPVC / CSA certified",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "High",
+      "africa_notes": "International code compliance and flat-pack / volumetric export pipelines make Yahgee immediately viable for African hotels, workforce camps, clinics, and rapid urban housing.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: Corporate roots in Nanshan Holdings network, Shenzhen, with nearby Dongguan regional manufacturing.",
+      "url": "https://www.yahgee.com",
+      "url_display": "yahgee.com",
+      "paper_title": "Yahgee — International MiC, PPVC & Flat-Pack Modular Portfolio",
+      "paper_url": "https://www.yahgee.com",
+      "image_rel": "assets/images/p35_yahgee.jpg",
+      "image_source_urls": [
+        "https://www.yahgee.com",
+        "https://www.yahgee.com/products/"
+      ],
+      "wikimedia_query": "modular container building architecture steel",
+      "contact_email": "info@yahgee.com",
+      "contact_cc": "",
+      "contact_label": "Yahgee Modular Building Team",
+      "visit_hub": "Shenzhen Nanshan Holdings Network & Dongguan Regional Facility",
+      "email_focus": "Yahgee's internationally certified volumetric steel MiC, Singapore PPVC, and flat-pack modular systems for hospitality, housing, and Belt & Road export"
+    },
+    {
+      "id": "p36",
+      "slug": "ccistc_modular",
+      "index": "36",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "CSCEC Integrated Sci & Tech (CCISTC)",
+      "organization": "China Construction Integrated Science & Technology Co., Ltd.",
+      "location": "Shenzhen-Shantou Special Cooperation Zone, China",
+      "region": "China / GBA",
+      "tagline": "Automated ME-House 3D modular system & 30,000-unit/yr smart MiC park",
+      "summary": "Acting as CSCEC's dedicated modular product platform, CCISTC operates a highly automated smart factory in the China Construction Green Industrial Park (Shenzhen-Shantou Special Cooperation Zone) with a 30,000-unit annual capacity. Its proprietary ME-House 3D modular system delivers permanent multi-story housing, hotels, schools, and hospitals.",
+      "slide_caption": "Shenzhen-Shantou smart MiC park (30k units/yr) & ME-House 3D modules.",
+      "key_metric": "30,000 units/yr / ME-House 3D MiC",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "Medium-High",
+      "africa_notes": "High-capacity automated modular lines suit large-scale African public housing, schools, and hospital turnkeys backed by institutional financing.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: China Construction Green Industrial Park, Shenzhen-Shantou Special Cooperation Zone.",
+      "url": "https://ccistc.cscec.com",
+      "url_display": "ccistc.cscec.com",
+      "paper_title": "CCISTC — ME-House 3D Modular Ecological Building System",
+      "paper_url": "https://ccistc.cscec.com",
+      "image_rel": "assets/images/p36_ccistc_modular.jpg",
+      "image_source_urls": [
+        "https://ccistc.cscec.com",
+        "https://english.cscec.com"
+      ],
+      "wikimedia_query": "automated factory modular building construction steel",
+      "contact_email": "gaozejun@cscec.com",
+      "contact_cc": "zhao-bo@cscec.com",
+      "contact_label": "CCISTC Modular Engineering Team",
+      "visit_hub": "China Construction Green Industrial Park, Shenzhen-Shantou Special Cooperation Zone",
+      "email_focus": "CCISTC's ME-House 3D modular building system and automated smart manufacturing lines at the Shenzhen-Shantou Green Industrial Park"
+    },
+    {
+      "id": "p37",
+      "slug": "sz_sez_construction",
+      "index": "37",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Shenzhen SEZ Construction (Tech-GIE)",
+      "organization": "Shenzhen SEZ Construction Science & Industry Group",
+      "location": "Shenzhen, China",
+      "region": "China / GBA",
+      "tagline": "Municipal flagship for millimeter-precision steel/concrete MiC & PCMES",
+      "summary": "Operating under Shenzhen Special Zone Construction Development Group, Tech-GIE integrates BIM and Precast Construction Manufacturing Execution Systems (PCMES) across municipal steel, precast concrete, and ALC panel plants. It supplies certified concrete and hybrid MiC modules for high-density Shenzhen and Hong Kong public housing.",
+      "slide_caption": "Shenzhen municipal MiC & precast group driven by BIM + PCMES digital twins.",
+      "key_metric": "BIM+PCMES / mm-precision MiC",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "Medium-High",
+      "africa_notes": "Strong reference for municipal-scale precast concrete + steel hybrid housing programs and digital factory execution (PCMES) transferable to African urban corridors.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: Shenzhen SEZ Construction Science & Industry Group HQ and municipal prefab bases.",
+      "url": "https://www.szcgkg.com",
+      "url_display": "szcgkg.com",
+      "paper_title": "Shenzhen SEZ Construction — Digital MiC & PCMES Framework",
+      "paper_url": "https://www.szcgkg.com",
+      "image_rel": "assets/images/p37_sz_sez_construction.jpg",
+      "image_source_urls": [
+        "https://www.szcgkg.com"
+      ],
+      "wikimedia_query": "precast concrete modular high rise construction",
+      "contact_email": "",
+      "contact_cc": "",
+      "contact_label": "Shenzhen SEZ Construction Sci & Industry Team",
+      "visit_hub": "Shenzhen SEZ Construction Sci & Industry HQ & Municipal Prefab Bases",
+      "email_focus": "your millimeter-precision concrete and steel MiC systems and BIM/PCMES digital factory management workflows"
+    },
+    {
+      "id": "p38",
+      "slug": "ccsd_mic",
+      "index": "38",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "China Construction SZ Decoration (CCSD)",
+      "organization": "China Construction Shenzhen Decoration Co., Ltd.",
+      "location": "Luohu District, Shenzhen, China",
+      "region": "China / GBA",
+      "tagline": "Luohu HQ integrating curtain walls, MEP & finishes into automated MiC lines",
+      "summary": "Headquartered in Shenzhen's Luohu District under CSCEC, CCSD operates an integrated Modular Integrated Construction (MiC) division that unites structural framing, unitized curtain-wall facades, MEP runs, and architectural interior fit-outs inside green assembly factories for hospitals, schools, and apartments.",
+      "slide_caption": "Luohu HQ uniting unitized facades, MEP & finishes in factory MiC lines.",
+      "key_metric": "Integrated facade + MEP + MiC",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "Medium",
+      "africa_notes": "High architectural finish integration and modular bathroom/kitchen pods suit flagship hotels, hospitals, and commercial towers where speed and envelope precision are critical.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: Luohu District HQ & CCSD green assembly demonstration facilities.",
+      "url": "https://www.zjszzs.com",
+      "url_display": "zjszzs.com",
+      "paper_title": "CCSD — Integrated MiC Facade & Interior Assembly Systems",
+      "paper_url": "https://www.zjszzs.com",
+      "image_rel": "assets/images/p38_ccsd_mic.jpg",
+      "image_source_urls": [
+        "https://www.zjszzs.com"
+      ],
+      "wikimedia_query": "curtain wall facade modular architecture Shenzhen",
+      "contact_email": "zjsz@cscec.com",
+      "contact_cc": "",
+      "contact_label": "CCSD MiC & Facade Division",
+      "visit_hub": "Luohu District Headquarters, Shenzhen",
+      "email_focus": "CCSD's integrated MiC approach uniting structural modules, architectural curtain-wall envelopes, MEP, and factory interior fit-outs"
+    },
+    {
+      "id": "p39",
+      "slug": "aluhouse",
+      "index": "39",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "AluHouse (Aluminum & Hybrid MiC)",
+      "organization": "AluHouse (ZQ) Technology Co., Ltd.",
+      "location": "Hong Kong HQ & Zhaoqing High-Tech Zone, GBA",
+      "region": "China / GBA",
+      "tagline": "Lightweight aluminum, steel & hybrid MiC certified for HK Light Public Housing",
+      "summary": "Operating out of the Asia Aluminum Industrial City in Zhaoqing (~2h from Shenzhen) with a Hong Kong HQ, AluHouse pioneered Hong Kong BD pre-accepted aluminum-frame and hybrid MiC systems (incl. HK28 & MiC 2/2018). Its lightweight modules rapidly delivered transitional housing, hostels, and public livelihood buildings.",
+      "slide_caption": "Zhaoqing GBA smart plant delivering aluminum & hybrid MiC modules.",
+      "key_metric": "HK BD MiC 2/2018 / aluminum MiC",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "High",
+      "africa_notes": "Corrosion-resistant aluminum framing reduces module dead weight for lighter cranes and coastal African ports while accelerating multi-story assembly.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "GBA VISIT (~2h from SZ): Asia Aluminum Industrial City, Zhaoqing High-Tech Zone / HK HQ.",
+      "url": "https://www.aluhouse.com",
+      "url_display": "aluhouse.com",
+      "paper_title": "AluHouse — Pre-Accepted Aluminum & Steel MiC Building Systems",
+      "paper_url": "https://www.aluhouse.com",
+      "image_rel": "assets/images/p39_aluhouse.jpg",
+      "image_source_urls": [
+        "https://www.aluhouse.com",
+        "https://www.aluhouse.com/en/"
+      ],
+      "wikimedia_query": "aluminum modular building facade contemporary",
+      "contact_email": "sales@aluhouse.com",
+      "contact_cc": "given.lin@aluhouse.com",
+      "contact_label": "AluHouse MiC Team",
+      "visit_hub": "Hong Kong HQ & Zhaoqing High-Tech Zone Smart Plant (GBA)",
+      "email_focus": "AluHouse's lightweight aluminum and hybrid MiC systems, corrosion performance, and rapid multi-story assembly workflows"
+    },
+    {
+      "id": "p40",
+      "slug": "unistress_mic",
+      "index": "40",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Unistress (Huizhou MiC Plant)",
+      "organization": "Unistress Building Construction Ltd.",
+      "location": "Hong Kong HQ & Huizhou, Guangdong GBA",
+      "region": "China / GBA",
+      "tagline": "Closest cross-border Huizhou MiC plant producing BD-accepted concrete/steel units",
+      "summary": "A Hong Kong registered general building contractor under Fortune Peace Holdings, Unistress operates an approved concrete and steel MiC fabrication base in neighboring Huizhou (~1h east of Shenzhen). Its volumetric systems hold Hong Kong Buildings Department pre-acceptance for permanent multi-story residential and institutional developments.",
+      "slide_caption": "Huizhou GBA MiC facility (~1h from SZ) for permanent concrete/steel modules.",
+      "key_metric": "HK BD pre-accepted concrete/steel MiC",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "Medium",
+      "africa_notes": "Valuable technical benchmark for hybrid concrete-steel MiC structural detailing and cross-border quality assurance protocols.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "GBA VISIT (~1h east of SZ): Huizhou MiC fabrication base & Hong Kong contractor office.",
+      "url": "http://www.unistress.hk",
+      "url_display": "unistress.hk",
+      "paper_title": "Unistress Building Construction — Pre-Accepted MiC Portfolio",
+      "paper_url": "http://www.unistress.hk",
+      "image_rel": "assets/images/p40_unistress_mic.jpg",
+      "image_source_urls": [
+        "http://www.unistress.hk",
+        "https://www.fortunepeace.com.hk"
+      ],
+      "wikimedia_query": "modular integrated construction concrete crane",
+      "contact_email": "ubc@unistress.hk",
+      "contact_cc": "",
+      "contact_label": "Unistress Building Construction Team",
+      "visit_hub": "Huizhou MiC Plant (GBA) & Hong Kong Office",
+      "email_focus": "Unistress's pre-accepted concrete and steel MiC systems fabricated in Huizhou for permanent multi-story developments"
+    },
+    {
+      "id": "p41",
+      "slug": "gs_housing",
+      "index": "41",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "GS Housing (Guangdong Base)",
+      "organization": "Guangdong GS Housing Co., Ltd.",
+      "location": "Gaoming District, Foshan, GBA (~1.5h from SZ)",
+      "region": "China / GBA",
+      "tagline": "High-volume flat-pack & expandable modular camps (Shenzhen Metro Line 14)",
+      "summary": "Operating a major South China manufacturing hub in Foshan's Gaoming District, GS Housing produces automated flat-pack container houses, expandable homes, and multi-story steel modular complexes. The company supplied container housing across the full Shenzhen Metro Line 14 build and exports globally for schools, clinics, and workforce camps.",
+      "slide_caption": "Foshan GBA plant (Shenzhen Metro Line 14) building flat-pack & expandable units.",
+      "key_metric": "4 flat-packs per 40HQ / rapid camps",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "Very High",
+      "africa_notes": "Dense flat-pack ocean-freight ratios (4 units per 40HQ container) slash shipping costs to African ports for rapid clinics, schools, and site housing.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "GBA VISIT (~1.5h from SZ): Gaoming District automated factory in Foshan & Shenzhen project portfolio.",
+      "url": "https://www.gshousinggroup.com",
+      "url_display": "gshousinggroup.com",
+      "paper_title": "GS Housing — Flat-Pack & Multi-Story Steel Modular Systems",
+      "paper_url": "https://www.gshousinggroup.com",
+      "image_rel": "assets/images/p41_gs_housing.jpg",
+      "image_source_urls": [
+        "https://www.gshousinggroup.com",
+        "https://www.gsmodular.com"
+      ],
+      "wikimedia_query": "prefab modular container building site",
+      "contact_email": "info@gshousing.com.cn",
+      "contact_cc": "",
+      "contact_label": "GS Housing Guangdong Team",
+      "visit_hub": "Gaoming District Manufacturing Hub, Foshan (GBA)",
+      "email_focus": "GS Housing's automated flat-pack and expandable modular steel systems and high-efficiency ocean-freight packaging for emerging markets"
+    },
+    {
+      "id": "p42",
+      "slug": "guangdong_cbox",
+      "index": "42",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Guangdong C.Box (CBOX)",
+      "organization": "Guangdong C.Box Co., Ltd.",
+      "location": "Foshan, Guangdong GBA (~1.5h from SZ)",
+      "region": "China / GBA",
+      "tagline": "Export-first flat-pack, foldable & detachable container housing for Africa",
+      "summary": "Based in Foshan within the Greater Bay Area, Guangdong C.Box specializes in rapid-deployment flat-pack, detachable, and foldable container buildings engineered specifically for long-haul export. Its catalog covers multi-story workforce camps, mobile classrooms, clinics, and affordable modular dwellings deployed across Africa and Southeast Asia.",
+      "slide_caption": "Foshan GBA exporter of flat-pack, foldable & detachable Africa-ready units.",
+      "key_metric": "Foldable & flat-pack / Africa export",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "Very High",
+      "africa_notes": "Lower-CapEx rapid-deployment counterpart to heavy volumetric MiC, already optimized for African port logistics, remote mining camps, and emergency clinics.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "GBA VISIT (~1.5h from SZ): Guangdong C.Box factory & showroom in Foshan.",
+      "url": "https://www.cboxcontainerhouse.com",
+      "url_display": "cboxcontainerhouse.com",
+      "paper_title": "Guangdong C.Box — Flat-Pack & Foldable Container Export Specs",
+      "paper_url": "https://www.cboxcontainerhouse.com",
+      "image_rel": "assets/images/p42_guangdong_cbox.jpg",
+      "image_source_urls": [
+        "https://www.cboxcontainerhouse.com"
+      ],
+      "wikimedia_query": "modular container office building",
+      "contact_email": "Sales609@cbox.ltd",
+      "contact_cc": "",
+      "contact_label": "Guangdong C.Box Export Team",
+      "visit_hub": "Guangdong C.Box Facility, Foshan (GBA)",
+      "email_focus": "CBOX's flat-pack, foldable, and detachable modular systems and your field experience exporting rapid buildings to African markets"
+    },
+    {
+      "id": "p43",
+      "slug": "apex_ecobuilt",
+      "index": "43",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "APEX Ecobuilt (Aluminum Pods)",
+      "organization": "APEX Ecobuilt",
+      "location": "Shenzhen, China",
+      "region": "China / GBA",
+      "tagline": "Shenzhen-HQ architectural aluminum extrusion & panoramic modular resort pods",
+      "summary": "Headquartered in Shenzhen, APEX Ecobuilt combines architectural aluminum extrusion and unitized curtain-wall engineering with prefabricated modular space-capsule and resort units. Pairing aviation-grade aluminum shells, Low-E panoramic glazing, and smart IoT building controls, it targets boutique hospitality and eco-tourism developments.",
+      "slide_caption": "Shenzhen-HQ aluminum extrusion + curtain-wall modular hospitality pods.",
+      "key_metric": "Alu-extrusion + Low-E glass pods",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "High",
+      "africa_notes": "Lightweight corrosion-resistant aluminum pods suit off-grid safari lodges, coastal hospitality, and rapid resort developments without heavy concrete foundations.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: APEX Ecobuilt Shenzhen headquarters & modular pod showcase.",
+      "url": "https://www.apexecobuilt.com",
+      "url_display": "apexecobuilt.com",
+      "paper_title": "APEX Ecobuilt — Aluminum Modular Pod & Curtain-Wall Systems",
+      "paper_url": "https://www.apexecobuilt.com",
+      "image_rel": "assets/images/p43_apex_ecobuilt.jpg",
+      "image_source_urls": [
+        "https://www.apexecobuilt.com"
+      ],
+      "wikimedia_query": "modern glass aluminum pavilion cabin architecture",
+      "contact_email": "daiwen@apexecobuilt.com",
+      "contact_cc": "",
+      "contact_label": "APEX Ecobuilt Team",
+      "visit_hub": "APEX Ecobuilt Headquarters, Shenzhen",
+      "email_focus": "APEX Ecobuilt's architectural aluminum extrusion systems, panoramic modular pods, and bespoke resort/hospitality prefabrication"
+    },
+    {
+      "id": "p44",
+      "slug": "lsc_housing",
+      "index": "44",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Shenzhen Langsheng Cabin (LSC)",
+      "organization": "Shenzhen Langsheng Cabin Housing Tech Co., Ltd.",
+      "location": "Shenzhen HQ & Huizhou Plant, China",
+      "region": "China / GBA",
+      "tagline": "Shenzhen-HQ smart IoT space capsules, Apple cabins & expandable containers",
+      "summary": "Headquartered in Shenzhen with manufacturing lines in nearby Huizhou, LSC Housing fabricates prefabricated space-capsule dwellings, aluminum Apple cabins, expandable container homes, and folding shelters. Units integrate Shenzhen smart-home IoT controls and factory-fitted MEP for plug-and-play hospitality and rapid housing.",
+      "slide_caption": "Shenzhen HQ / Huizhou plant producing Apple cabins & expandable units.",
+      "key_metric": "Plug-and-play IoT pods / Huizhou line",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "High",
+      "africa_notes": "Pre-finished turnkey cabins minimize skilled on-site trades for rapid hospitality, glamping, and modular studio deployments.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: Shenzhen HQ & Huizhou cabin fabrication plant (~1h east).",
+      "url": "https://lschouse.en.made-in-china.com/",
+      "url_display": "lschouse.en.made-in-china.com",
+      "paper_title": "LSC Housing — Space Capsule & Expandable Container Specs",
+      "paper_url": "https://lschouse.en.made-in-china.com/",
+      "image_rel": "assets/images/p44_lsc_housing.jpg",
+      "image_source_urls": [
+        "https://lschouse.en.made-in-china.com/"
+      ],
+      "wikimedia_query": "futuristic prefab capsule tiny house architecture",
+      "contact_email": "",
+      "contact_cc": "",
+      "contact_label": "LSC Housing (Shenzhen Langsheng Cabin) Team",
+      "visit_hub": "Shenzhen HQ & Huizhou Cabin Manufacturing Plant",
+      "email_focus": "LSC Housing's prefabricated Apple cabins, space-capsule units, and expandable container systems with integrated smart MEP"
+    },
+    {
+      "id": "p45",
+      "slug": "premium_modular",
+      "index": "45",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Premium Modular House (Shenzhen)",
+      "organization": "Premium Modular House (Shenzhen) Co., Ltd.",
+      "location": "Shenzhen / Guangzhou HQ & Zhaoqing Plant, GBA",
+      "region": "China / GBA",
+      "tagline": "Export flat-pack, folding & expandable containers + light-steel modules",
+      "summary": "Operating from the Shenzhen/Guangzhou corridor with manufacturing in Zhaoqing's Jintao Industrial Park, Premium Modular House exports detachable, folding, and expandable container houses alongside light-steel/aluminum modular buildings and space capsules tailored to overseas site assembly.",
+      "slide_caption": "Shenzhen/Zhaoqing exporter of folding, detachable & light-steel modules.",
+      "key_metric": "Folding & expandable export kits",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "High",
+      "africa_notes": "Folding and detachable container formats compress ocean-freight volume for remote African project sites lacking heavy crane infrastructure.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN / GBA: Shenzhen office & Zhaoqing Jintao Industrial Park plant.",
+      "url": "https://www.modularhouseprefab.com",
+      "url_display": "modularhouseprefab.com",
+      "paper_title": "Premium Modular House — Export Container & Light-Steel Catalog",
+      "paper_url": "https://www.modularhouseprefab.com",
+      "image_rel": "assets/images/p45_premium_modular.jpg",
+      "image_source_urls": [
+        "https://www.modularhouseprefab.com"
+      ],
+      "wikimedia_query": "prefabricated steel frame modular house",
+      "contact_email": "sales@modularhouseprefab.com",
+      "contact_cc": "",
+      "contact_label": "Premium Modular House (Shenzhen) Team",
+      "visit_hub": "Shenzhen Office & Zhaoqing Jintao Industrial Park Plant",
+      "email_focus": "your folding, detachable, and expandable container housing lines and light-steel modular export specifications"
+    },
+    {
+      "id": "p46",
+      "slug": "shenzhen_ejlink",
+      "index": "46",
+      "category_id": "cat07",
+      "category_name": "Shenzhen & GBA Construction Tech Ecosystem",
+      "short_category": "07 SHENZHEN",
+      "name": "Shenzhen EJLINK Modular Prefab",
+      "organization": "Shenzhen EJLINK Technology Co., Ltd.",
+      "location": "Shenzhen, China",
+      "region": "China / GBA",
+      "tagline": "Shenzhen supplier of double-wing expandable & foldable container homes",
+      "summary": "Based in Shenzhen, EJLINK Technology supplies project-oriented foldable, flat-pack, and double-wing expandable container houses (15ft–40ft) plus light-steel modular structures. Units offer customizable 110V/220V electrical packages, optional solar integration, and sandwich-panel insulation for rapid site camps and ADUs.",
+      "slide_caption": "Shenzhen supplier of double-wing expandable & foldable container units.",
+      "key_metric": "Double-wing expandable / 15–40ft",
+      "trl": "TRL 8–9 Commercial",
+      "africa_fit": "High",
+      "africa_notes": "Double-wing expandable units unfold on-site with minimal skilled labor and support solar-ready electrical packages for off-grid African sites.",
+      "shenzhen_local": true,
+      "rapid_construction": true,
+      "shenzhen_notes": "VISIT IN SHENZHEN: Shenzhen EJLINK Technology Co., Ltd. offices.",
+      "url": "https://ejlink.en.made-in-china.com/",
+      "url_display": "ejlink.en.made-in-china.com",
+      "paper_title": "Shenzhen EJLINK — Expandable & Foldable Container Specifications",
+      "paper_url": "https://ejlink.en.made-in-china.com/",
+      "image_rel": "assets/images/p46_shenzhen_ejlink.jpg",
+      "image_source_urls": [
+        "https://ejlink.en.made-in-china.com/"
+      ],
+      "wikimedia_query": "expandable container home modular prefab",
+      "contact_email": "",
+      "contact_cc": "",
+      "contact_label": "Shenzhen EJLINK Modular Team",
+      "visit_hub": "Shenzhen EJLINK Technology Offices",
+      "email_focus": "your double-wing expandable and foldable container housing systems and solar-ready export configurations"
     }
   ]
 }

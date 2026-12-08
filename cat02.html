@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BAD | 02 3D Concrete &amp; Raw Earth Printing</title>
+  <link rel="icon" href="data:,">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="appShell" class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand-group">
+          <a id="backHomeLink" class="back-home-link pressable" href="index.html" style="">← Categories</a>
+          <a class="brand-lockup" href="index.html">
+            <img class="brand-logo" src="assets/logos/BAD_logo_compact.png" alt="BAD.">
+            <span class="brand-meta">Shenzhen Tech Scout</span>
+          </a>
+        </div>
+        <div class="topbar-actions">
+          <span id="resultCount" class="count-pill">46 REFS</span>
+          <button id="shortlistToggleBtn" type="button" class="btn-shortlist pressable">SHORTLIST [0]</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="homeView" style="display:none;"></div>
+
+      <div id="subpageView" style="display:none;">
+        <section class="subpage-hero">
+          <div id="subpageKicker" class="hero-kicker"></div>
+          <h1 id="subpageTitle" class="subpage-title"></h1>
+          <p id="subpageDesc" class="hero-sub"></p>
+
+          <div id="outreachBar" class="outreach-bar" style="display:none;">
+            <button id="outreachBarToggle" type="button" class="outreach-bar-head pressable">
+              <span>
+                <span class="outreach-bar-title">Founder Meeting Outreach · Ali Basbous</span>
+                <span class="outreach-bar-sub"> — Configure Shenzhen trip dates &amp; sender details for customized emails</span>
+              </span>
+              <span class="cat-index-count">EDIT ▾</span>
+            </button>
+            <div class="outreach-bar-body">
+              <div class="profile-grid">
+                <div class="field-group">
+                  <label class="field-label" for="barDates">Shenzhen Visit Dates</label>
+                  <input id="barDates" class="field-input" type="text" placeholder="e.g. January 12–18, 2027">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="barName">Sender Name</label>
+                  <input id="barName" class="field-input" type="text" placeholder="e.g. Ali Basbous / Studio Coordinator">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="barRole">Sender Role</label>
+                  <input id="barRole" class="field-input" type="text" placeholder="e.g. Founder &amp; Principal / Architect">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="barContact">Phone / Email / WeChat</label>
+                  <input id="barContact" class="field-input" type="text" placeholder="e.g. ali@builtbyassociativedata.com">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="controls" aria-label="Filter catalog">
+          <div class="cat-strip-wrap">
+            <div id="catStrip" class="cat-strip"></div>
+          </div>
+          <div class="filter-row">
+            <div class="search-wrap">
+              <input id="searchInput" class="search-input" type="search" placeholder="Search CIMC, Yahgee, MiC, 3D printing, Africa, robotics...">
+            </div>
+            <div class="quick-filters">
+              <button id="chipRapid" type="button" class="chip pressable" style="display:none;">Rapid Construction</button>
+              <button id="chipHasEmail" type="button" class="chip pressable" style="display:none;">Has Direct Email</button>
+              <button id="chipAfrica" type="button" class="chip pressable">Africa Proven / High</button>
+              <button id="chipShortlist" type="button" class="chip pressable">Shortlisted Only</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="projectGrid" class="grid" aria-live="polite"></section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>BAD — Built by Associative Data | Shenzhen Construction Tech Scout</span>
+      <span>12 . 2026 | 46 Curated References</span>
+    </footer>
+  </div>
+
+  <!-- Draggable Detail Sheet -->
+  <div id="detailOverlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="detailKicker">
+    <div class="sheet">
+      <div class="sheet-grabber-wrap" aria-hidden="true"><div class="sheet-grabber"></div></div>
+      <div class="sheet-head">
+        <span id="detailKicker" class="sheet-kicker">PROJECT DETAIL</span>
+        <button id="closeDetailBtn" type="button" class="btn-close pressable">Close</button>
+      </div>
+      <div id="detailBody" class="sheet-body"></div>
+      <div class="drawer-actions">
+        <button id="detailShortlistBtn" type="button" class="btn-action pressable">+ ADD TO SHORTLIST</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Draggable Email Composer Sheet -->
+  <div id="emailOverlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="emailKicker">
+    <div class="sheet">
+      <div class="sheet-grabber-wrap" aria-hidden="true"><div class="sheet-grabber"></div></div>
+      <div class="sheet-head">
+        <span id="emailKicker" class="sheet-kicker">FOUNDER MEETING OUTREACH</span>
+        <button id="closeEmailBtn" type="button" class="btn-close pressable">Close</button>
+      </div>
+      <div id="emailBody" class="sheet-body">
+        <h2 id="emailCompanyTitle" class="sheet-title"></h2>
+        <div id="emailCompanyMeta" class="sheet-org"></div>
+
+        <div class="sheet-section">
+          <div class="sheet-label">Your Shenzhen Trip &amp; Sender Profile (Saved Locally)</div>
+          <div class="profile-grid" style="padding-top:0.25rem;">
+            <div class="field-group">
+              <label class="field-label" for="outreachDates">Visit Dates</label>
+              <input id="outreachDates" class="field-input" type="text">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="outreachName">Sender Name</label>
+              <input id="outreachName" class="field-input" type="text">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="outreachRole">Sender Role</label>
+              <input id="outreachRole" class="field-input" type="text">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="outreachContact">Email / Phone / WeChat</label>
+              <input id="outreachContact" class="field-input" type="text">
+            </div>
+          </div>
+        </div>
+
+        <div class="sheet-section">
+          <div class="profile-grid" style="padding-top:0;">
+            <div class="field-group">
+              <label class="field-label" for="emailToInput">To (Recipient Email)</label>
+              <input id="emailToInput" class="field-input" type="email" placeholder="Paste contact email address...">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="emailCcInput">CC (Optional)</label>
+              <input id="emailCcInput" class="field-input" type="email" placeholder="Optional CC address">
+            </div>
+          </div>
+          <div id="emailPortalNotice" class="email-portal-notice" style="display:none;"></div>
+        </div>
+
+        <div class="sheet-section">
+          <div class="field-group" style="margin-bottom:0.65rem;">
+            <label class="field-label" for="emailSubjectInput">Subject</label>
+            <input id="emailSubjectInput" class="field-input" type="text">
+          </div>
+          <div class="email-meta-row">
+            <label class="field-label" for="emailBodyInput" style="margin:0;">Customized Message</label>
+            <button id="emailResetBtn" type="button" class="btn-mini pressable">Reset Template</button>
+          </div>
+          <textarea id="emailBodyInput" class="email-body-box"></textarea>
+        </div>
+      </div>
+      <div class="drawer-actions">
+        <a id="emailGmailBtn" class="btn-action pressable dark" href="#" target="_blank" rel="noopener noreferrer">Open in Gmail ↗</a>
+        <a id="emailMailtoBtn" class="btn-action pressable" href="#">Mail App ✉</a>
+        <button id="emailCopyBtn" type="button" class="btn-action pressable">Copy Email</button>
+        <button id="emailMarkSentBtn" type="button" class="btn-action pressable">Mark Sent</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Draggable Shortlist Drawer -->
+  <div id="drawerOverlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="sheet">
+      <div class="sheet-grabber-wrap" aria-hidden="true"><div class="sheet-grabber"></div></div>
+      <div class="sheet-head">
+        <span id="drawerTitle" class="sheet-kicker">Scout Shortlist &amp; Field Notes</span>
+        <button id="closeDrawerBtn" type="button" class="btn-close pressable">Close</button>
+      </div>
+      <div id="drawerBody" class="sheet-body"></div>
+      <div class="drawer-actions">
+        <button id="copySummaryBtn" type="button" class="btn-action pressable dark">Copy WeChat / WhatsApp</button>
+        <button id="exportJsonBtn" type="button" class="btn-action pressable">Export JSON</button>
+        <button id="clearListBtn" type="button" class="btn-action pressable">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Frosted Undo Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <span id="toastMsg"></span>
+    <button id="toastUndoBtn" type="button" class="toast-undo pressable" style="display:none;">Undo</button>
+  </div>
+
+  <script>window.__INITIAL_VIEW__ = "cat02";window.__IS_OFFLINE__ = false;</script>
+<script src="app.js"></script>
+</body>
+</html>
